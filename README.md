@@ -28,6 +28,7 @@ My Daily Leetcode Practice
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Kamal19x/leetcode-practice/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/Kamal19x/leetcode-practice/tree/master/0066-plus-one) |
 ## Quicksort
 |  |
