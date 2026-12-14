@@ -29,6 +29,7 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Kamal19x/leetcode-practice/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Kamal19x/leetcode-practice/tree/master/0066-plus-one) |
 ## Quicksort
 |  |
