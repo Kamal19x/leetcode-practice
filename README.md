@@ -11,6 +11,7 @@ My Daily Leetcode Practice
 | [0031-next-permutation](https://github.com/Kamal19x/leetcode-practice/tree/master/0031-next-permutation) |
 | [0066-plus-one](https://github.com/Kamal19x/leetcode-practice/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
+| [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kamal19x/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
@@ -41,4 +42,16 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
+## Binary Search
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
