@@ -38,6 +38,7 @@ My Daily Leetcode Practice
 | [0009-palindrome-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Kamal19x/leetcode-practice/tree/master/0066-plus-one) |
 | [0507-perfect-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0507-perfect-number) |
+| [1903-largest-odd-number-in-string](https://github.com/Kamal19x/leetcode-practice/tree/master/1903-largest-odd-number-in-string) |
 ## Quicksort
 |  |
 | ------- |
@@ -71,4 +72,9 @@ My Daily Leetcode Practice
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kamal19x/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0125-valid-palindrome](https://github.com/Kamal19x/leetcode-practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Kamal19x/leetcode-practice/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/Kamal19x/leetcode-practice/tree/master/1903-largest-odd-number-in-string) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/Kamal19x/leetcode-practice/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
