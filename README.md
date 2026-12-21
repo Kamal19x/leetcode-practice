@@ -6,6 +6,7 @@ My Daily Leetcode Practice
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Kamal19x/leetcode-practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kamal19x/leetcode-practice/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/Kamal19x/leetcode-practice/tree/master/0031-next-permutation) |
@@ -70,6 +71,7 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kamal19x/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/Kamal19x/leetcode-practice/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/Kamal19x/leetcode-practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Kamal19x/leetcode-practice/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Kamal19x/leetcode-practice/tree/master/1903-largest-odd-number-in-string) |
@@ -77,4 +79,8 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/Kamal19x/leetcode-practice/tree/master/1903-largest-odd-number-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Kamal19x/leetcode-practice/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
