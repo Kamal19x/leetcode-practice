@@ -21,6 +21,7 @@ My Daily Leetcode Practice
 | [0016-3sum-closest](https://github.com/Kamal19x/leetcode-practice/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/Kamal19x/leetcode-practice/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/Kamal19x/leetcode-practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Kamal19x/leetcode-practice/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kamal19x/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -68,5 +69,6 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kamal19x/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0125-valid-palindrome](https://github.com/Kamal19x/leetcode-practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Kamal19x/leetcode-practice/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
