@@ -13,6 +13,7 @@ My Daily Leetcode Practice
 | [0053-maximum-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Kamal19x/leetcode-practice/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
+| [0152-maximum-product-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Kamal19x/leetcode-practice/tree/master/0713-subarray-product-less-than-k) |
@@ -140,4 +141,5 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
