@@ -10,6 +10,7 @@ My Daily Leetcode Practice
 | [0015-3sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kamal19x/leetcode-practice/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/Kamal19x/leetcode-practice/tree/master/0031-next-permutation) |
+| [0053-maximum-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Kamal19x/leetcode-practice/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
@@ -131,4 +132,12 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
