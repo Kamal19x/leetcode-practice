@@ -16,6 +16,7 @@ My Daily Leetcode Practice
 | [0152-maximum-product-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/Kamal19x/leetcode-practice/tree/master/0303-range-sum-query-immutable) |
 | [0713-subarray-product-less-than-k](https://github.com/Kamal19x/leetcode-practice/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/Kamal19x/leetcode-practice/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0918-maximum-sum-circular-subarray) |
@@ -84,6 +85,7 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0303-range-sum-query-immutable](https://github.com/Kamal19x/leetcode-practice/tree/master/0303-range-sum-query-immutable) |
 | [0713-subarray-product-less-than-k](https://github.com/Kamal19x/leetcode-practice/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Kamal19x/leetcode-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Kamal19x/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
@@ -159,4 +161,8 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0918-maximum-sum-circular-subarray) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Kamal19x/leetcode-practice/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
