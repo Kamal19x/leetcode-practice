@@ -11,6 +11,7 @@ My Daily Leetcode Practice
 | [0016-3sum-closest](https://github.com/Kamal19x/leetcode-practice/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/Kamal19x/leetcode-practice/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Kamal19x/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Kamal19x/leetcode-practice/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0152-maximum-product-subarray) |
@@ -45,6 +46,7 @@ My Daily Leetcode Practice
 | ------- |
 | [0015-3sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kamal19x/leetcode-practice/tree/master/0016-3sum-closest) |
+| [0056-merge-intervals](https://github.com/Kamal19x/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kamal19x/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Math
@@ -59,6 +61,7 @@ My Daily Leetcode Practice
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Kamal19x/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
