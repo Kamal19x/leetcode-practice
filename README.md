@@ -19,6 +19,7 @@ My Daily Leetcode Practice
 | [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Kamal19x/leetcode-practice/tree/master/0303-range-sum-query-immutable) |
+| [0455-assign-cookies](https://github.com/Kamal19x/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0713-subarray-product-less-than-k](https://github.com/Kamal19x/leetcode-practice/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/Kamal19x/leetcode-practice/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0918-maximum-sum-circular-subarray) |
@@ -40,6 +41,7 @@ My Daily Leetcode Practice
 | [0202-happy-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Kamal19x/leetcode-practice/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/Kamal19x/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Kamal19x/leetcode-practice/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kamal19x/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -49,6 +51,7 @@ My Daily Leetcode Practice
 | [0016-3sum-closest](https://github.com/Kamal19x/leetcode-practice/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/Kamal19x/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/Kamal19x/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kamal19x/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Math
 |  |
@@ -64,6 +67,7 @@ My Daily Leetcode Practice
 | ------- |
 | [0056-merge-intervals](https://github.com/Kamal19x/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/Kamal19x/leetcode-practice/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -118,6 +122,7 @@ My Daily Leetcode Practice
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Kamal19x/leetcode-practice/tree/master/0455-assign-cookies) |
 | [1903-largest-odd-number-in-string](https://github.com/Kamal19x/leetcode-practice/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
