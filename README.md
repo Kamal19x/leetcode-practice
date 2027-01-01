@@ -16,6 +16,7 @@ My Daily Leetcode Practice
 | [0066-plus-one](https://github.com/Kamal19x/leetcode-practice/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/Kamal19x/leetcode-practice/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Kamal19x/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Kamal19x/leetcode-practice/tree/master/0303-range-sum-query-immutable) |
@@ -53,6 +54,7 @@ My Daily Leetcode Practice
 | [0016-3sum-closest](https://github.com/Kamal19x/leetcode-practice/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/Kamal19x/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Kamal19x/leetcode-practice/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Kamal19x/leetcode-practice/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/Kamal19x/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Kamal19x/leetcode-practice/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kamal19x/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -107,6 +109,7 @@ My Daily Leetcode Practice
 | [0076-minimum-window-substring](https://github.com/Kamal19x/leetcode-practice/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/Kamal19x/leetcode-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Kamal19x/leetcode-practice/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/Kamal19x/leetcode-practice/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Kamal19x/leetcode-practice/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Kamal19x/leetcode-practice/tree/master/0205-isomorphic-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/Kamal19x/leetcode-practice/tree/master/0424-longest-repeating-character-replacement) |
@@ -157,6 +160,7 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Kamal19x/leetcode-practice/tree/master/0169-majority-element) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Kamal19x/leetcode-practice/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
@@ -182,4 +186,12 @@ My Daily Leetcode Practice
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Kamal19x/leetcode-practice/tree/master/0881-boats-to-save-people) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Kamal19x/leetcode-practice/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Kamal19x/leetcode-practice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
